@@ -29,7 +29,7 @@ function App() {
           <input
             type="text"
             name="name"
-            placeholder="Your Name"
+            placeholder="laude nihal"
             value={formData.name}
             onChange={handleChange}
             required
@@ -38,7 +38,7 @@ function App() {
           <input
             type="email"
             name="email"
-            placeholder="Your Email"
+            placeholder="laude nihal"
             value={formData.email}
             onChange={handleChange}
             required
@@ -47,7 +47,7 @@ function App() {
           <input
             type="password"
             name="password"
-            placeholder="Password"
+            placeholder="laude nihal"
             value={formData.password}
             onChange={handleChange}
             required
@@ -55,7 +55,7 @@ function App() {
 
           <textarea
             name="message"
-            placeholder="Your Message"
+            placeholder="laude nihal"
             value={formData.message}
             onChange={handleChange}
             required
